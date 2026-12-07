@@ -24,7 +24,7 @@ The analysis focuses on answering the following business questions:
 
 ## Dashboard Preview
 
-![Supply Chain Performance Dashboard](images/supply-chain-dashboard.pdf)
+![Supply Chain Performance Dashboard](images/supply_chain_dashboard.pdf)
 
 ## Key Performance Indicators
 

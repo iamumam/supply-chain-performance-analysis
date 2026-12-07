@@ -1,0 +1,25 @@
+supplier_id,supplier_name,origin_country,supplier_tier
+1,Supplier A,China,Preferred
+2,Supplier B,Japan,Preferred
+3,Supplier C,Malaysia,Strategic
+4,Supplier D,India,Preferred
+5,Supplier E,China,Standard
+6,Supplier F,Japan,Strategic
+7,Supplier G,China,Preferred
+8,Supplier H,China,Preferred
+9,Supplier I,China,Standard
+10,Supplier J,China,Standard
+11,Supplier K,Indonesia,Strategic
+12,Supplier L,India,Strategic
+13,Supplier M,India,Standard
+14,Supplier N,Indonesia,Preferred
+15,Supplier O,Thailand,Standard
+16,Supplier P,Vietnam,Standard
+17,Supplier Q,United States,Standard
+18,Supplier R,Indonesia,Standard
+19,Supplier S,Germany,Standard
+20,Supplier T,Japan,Preferred
+21,Supplier U,China,Preferred
+22,Supplier V,Japan,Strategic
+23,Supplier W,Indonesia,Standard
+24,Supplier X,Indonesia,Standard
